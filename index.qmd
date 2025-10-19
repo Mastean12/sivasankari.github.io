@@ -1,0 +1,81 @@
+---
+title: "Sivasankari Sureshrajadurai Portfolio"
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
+    page-layout: full
+    title-block-style: none
+---
+
+<!-- ============================= -->
+<!--        HEADER SECTION         -->
+<!-- ============================= -->
+<div style="text-align:center; margin-top:20px;">
+  <img src="profile-photo.jpeg" alt="Photo of Sivasankari Sureshrajadurai" width="180" style="border-radius:50%; box-shadow:0 4px 12px rgba(0,0,0,0.15); margin-bottom:20px;">
+
+  <h1 style="color:#2c3e50; font-weight:700; margin-bottom:0;">Sivasankari Sureshrajadurai</h1>
+  <p><strong>MBA Student | IT Professional | Strategic Thinker | Team-Oriented Leader</strong></p>
+</div>
+
+<!-- Business teamwork header background -->
+<img src="teamwork.jpg" alt="Business teamwork background" width="100%" style="border-radius:12px; margin:30px 0; box-shadow:0 4px 14px rgba(0,0,0,0.2);">
+
+---
+
+## About Me
+
+I am an MBA student with a strong foundation in Information Technology and more than five years of professional experience in technical and administrative roles. I value teamwork and problem-solving through calm, respectful, and goal-focused discussion. My career reflects a consistent record of managing complex responsibilities with professionalism, integrity, and attention to detail.
+
+Currently, I work part-time at Main Street while pursuing my MBA, where I combine business learning with practical industry experience. I am passionate about integrating technology with management practices to create smarter, more efficient organizational solutions. My professional interests include digital transformation, project management, and strategic decision-making in modern business environments.
+
+<!-- Leadership image -->
+<img src="leadership.jpg" alt="Corporate leadership" width="650" style="display:block; margin:auto; border-radius:10px; margin-top:20px; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+
+---
+
+## Education
+
+| **Degree** | **Institution** | **Year** | **Focus Area** |
+|-------------|-----------------|-----------|----------------|
+| Master of Business Administration (MBA) | Hurix System Pvt  | Ongoing | Business Analytics, Leadership, Information Systems |
+| Bachelor of Science in Information Technology | Hurix System Pvt | Graduated | Software Systems, Data Analysis, Business Applications |
+
+---
+
+## Professional Experience
+
+**IT and Administrative Specialist | Main Street (Part-Time, Present)**  
+Responsible for coordinating daily operations, supporting IT system updates, and improving process efficiency. Collaborate with multiple teams to enhance productivity and client satisfaction.
+
+**IT Support Executive | [Previous Company Name] (Full-Time, 5+ Years)**  
+Delivered system maintenance, data management, and end-user support. Recognized for improving workflow efficiency and reliability across business operations.
+
+<!-- Collaboration image -->
+<img src="collaboration.jpg" alt="Professional collaboration" width="650" style="display:block; margin:auto; border-radius:10px; margin-top:25px; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+
+---
+
+## Skills and Strengths
+
+| **Skill Area** | **Proficiency Level** | **Tools / Methods** |
+|-----------------|-----------------------|---------------------|
+| Data Management & Software Support | Advanced | Excel, Power BI, SQL |
+| Business Analysis & Strategic Planning | Expert | SWOT, PESTLE, Porter’s 5 Forces |
+| Project Coordination & Team Leadership | Strong | Agile, Kanban, Collaboration Tools |
+| Communication & Time Management | Excellent | Reports, Presentations, CRM Tools |
+
+---
+
+## Personal Interests
+
+Beyond my professional work, I value spending time with family and exploring new learning opportunities that broaden my perspective. I enjoy reading about technology trends, participating in workshops, and engaging in community learning programs.
+
+---
+
+## Contact
+
+📧 **Email:** contact.sivasankari@outlook.com  
+🌐 **LinkedIn:** [linkedin.com/in/sivasankari-sureshrajadurai](https://linkedin.com/in/sivasankari-sureshrajadurai)  
+📍 **Location:** Kilpauk Garden, India

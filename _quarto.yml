@@ -1,0 +1,25 @@
+﻿project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Sivasankari Sureshrajadurai Portfolio"
+  navbar:
+    background: dark
+    logo: profile-photo.jpeg
+    left:
+      - href: index.qmd
+        text: Home
+    right:
+      - text: About
+        href: index.qmd#about-me
+      - text: Contact
+        href: index.qmd#contact
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    page-layout: full
